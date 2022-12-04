@@ -20,6 +20,10 @@ http://mybookworld.wikidot.com/openvpn
 `nano /opt/etc/openvpn/openvpn.conf`
 
 
+NAS side:
+
+https://www.wundertech.net/setup-a-static-ip-address-for-openvpn-clients-on-your-synology-nas/
+
 ———————————————————-
 
 http://mybookworld.wikidot.com/first-steps-with-mbwe

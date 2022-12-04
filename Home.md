@@ -11,8 +11,10 @@ Ramdrive:
 OpenVPN install:
 http://mybookworld.wikidot.com/openvpn
 
-`/opt/etc/init.d/S20openvpn  `
-
+`/opt/etc/init.d/S20openvpn`
+`cd /mnt/ramdisk/`
+`tail -f openvpn.log`
+`nano /opt/etc/openvpn/openvpn.conf`
 
 
 ———————————————————-

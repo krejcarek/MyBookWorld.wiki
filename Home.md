@@ -1,11 +1,10 @@
 # MyBookWorld
 
-Ramdrive
-
 Samba update
 http://mybookworld.wikidot.com/update-samba-blue-ring
 
 Ramdrive:
+https://web.archive.org/web/20090129172623/http://kyyhkynen.net/stuff/mybook/ramdisk.php
 
 
 OpenVPN install:
@@ -21,7 +20,6 @@ http://mybookworld.wikidot.com/openvpn
 
 
 NAS side:
-
 https://www.wundertech.net/setup-a-static-ip-address-for-openvpn-clients-on-your-synology-nas/
 
 ———————————————————-
